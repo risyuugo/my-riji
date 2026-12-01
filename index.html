@@ -19,7 +19,7 @@ main{max-width:760px;margin:auto;padding:14px}.view{display:none}.view.active{di
 <button data-view="list" class="active">日记</button><button data-view="calendar">日历</button><button data-view="write">写日记</button><button data-view="data">数据</button><button data-view="settings">设置</button>
 </nav></header>
 <main>
-<section id="list" class="view active"><div id="tagFilter" class="tags"></div><div id="entries"></div></section>
+<section id="list" class="view active"><div id="listScope" class="toolbar"><button class="btn primary" data-scope="all">全部显示</button><button class="btn" data-scope="month">本月</button></div><div id="tagFilter" class="tags"></div><div id="entries"></div></section>
 <section id="calendar" class="view"><div class="panel"><div class="month"><button class="btn" id="prevMonth">‹</button><strong id="monthTitle"></strong><button class="btn" id="nextMonth">›</button></div><div class="calendar" id="calendarGrid"></div></div><div id="calendarEntries"></div></section>
 <section id="write" class="view"><div class="panel">
 <input type="hidden" id="editId">
