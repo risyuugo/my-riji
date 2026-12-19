@@ -1,0 +1,9 @@
+{
+  "name": "我的日记",
+  "short_name": "日记",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ef",
+  "theme_color": "#b98278",
+  "lang": "zh-CN"
+}
